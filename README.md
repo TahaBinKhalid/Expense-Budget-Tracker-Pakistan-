@@ -8,10 +8,13 @@ A **React Native (Expo)** mobile app built for real-world expense management in 
 
 ## 📱 Screenshots
 
-> Add your screenshots here after running the app:
-> `![Dashboard](./screenshots/dashboard.png)`  
-> `![Budgets](./screenshots/budgets.png)`  
-> `![Analytics](./screenshots/analytics.png)`
+<img width="720" height="1612" alt="1000133094" src="https://github.com/user-attachments/assets/5c582825-f646-428a-85ec-e759cdfb0a4e" />
+<img width="720" height="1612" alt="1000133098" src="https://github.com/user-attachments/assets/ba20168a-f451-4208-b9a8-6aa430ae0cf9" />
+<img width="720" height="1612" alt="1000133096" src="https://github.com/user-attachments/assets/64da65bd-edb9-4ed6-8fc5-5ee9755a81c8" />
+<img width="720" height="1612" alt="1000133095" src="https://github.com/user-attachments/assets/3a534f82-a225-4fec-856e-010f99da6a96" />
+<img width="720" height="1612" alt="1000133099" src="https://github.com/user-attachments/assets/28596b0b-fdd8-4bf0-916c-fa692a9117e7" />
+<img width="720" height="1612" alt="1000133097" src="https://github.com/user-attachments/assets/2f8ae627-8e1c-45bc-adcb-fa46859a3b90" />
+
 
 ---
 
