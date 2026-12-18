@@ -108,18 +108,7 @@ ExpenseTracker/
 └── categories.js # Categories, colors, Pakistani price data
 
 
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-- **Node.js** 18+ and npm
-- **Expo Go** app on your Android phone (from Google Play Store)
-- Your phone and computer on the **same Wi-Fi network**
-
 ### Installation
-
-```bash
 # 1. Clone the repo
 git clone https://github.com/TahaBinKhalid/ExpenseTracker.git
 cd ExpenseTracker
@@ -130,7 +119,7 @@ npm install
 # 3. Start the Expo dev server
 npx expo start
 
-
+---
 Run on Your Phone
 Open Expo Go on Android
 
